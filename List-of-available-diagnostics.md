@@ -1,6 +1,33 @@
 
 # Diagnostics
 
+| 3.2         | Ready | Key                | Title                                          | Unit         | Dim | Reqs.                |
+|-------------|-------|--------------------|------------------------------------------------|--------------|-----|----------------------|
+| nlpoc       | [x]   | poc                | Particulate Organic Carbon                     | mmol C m-3   | 3D  | POC, GOC             |
+| troph       | [x]   | TrophicEfficiency  | Trophic Efficiency                             | -            | 3D  | ZOO, ZOO2, PHY, PHY2 |
+|             | [x]   | TrophicEfficiencyI | Trophic Efficiency - vertical summary          | -            | 2D  | ZOO, ZOO2, PHY, PHY2 |
+| lpr         | [X]   | ratioLarge         | Ratio Large phyto                              | -            | 3D  | PHY, PHY2            |
+|             | [X]   | ratioLargeM        | Ratio Large phyto - Vertical summary           | -            | 2D  | PHY, PHY2            |
+|             | [X]   | pocF               | POC sinking flux                               | mg C m-2 d-1 | 3D  | POC, GOC             |
+|             | [X]   | pocF200            | POC sinking flux @ 200m depth                  | mg C m-2 d-1 | 2D  | POC, GOC             |
+| ZchlMax     | [X]   | zchlmax            | Depth of Max. Chl.                             | m            | 2D  | CHL                  |
+|             | [X]   | nitracline         | Depth of max nitrate vertical gradient         | m            | 2D  | NO3                  |
+| NPP         | [X]   | TPPI               | Net Primary Production - vertically integrated | mg C m-2 d-1 | 2D  | TPP                  |
+| pH          | [ ]   |                    |                                                |              |     |                      |
+| O2          | [ ]   |                    |                                                |              |     |                      |
+| chlMax5     | [ ]   |                    | Maximum CHL concentration in the upper 5m      |              |     |                      |
+| chlMax5_150 | [ ]   |                    | Maximum CHL concentration between 10 and 150m  |              |     |                      |
+| TchlMax     | [ ]   |                    | Day of the Maximum CHL concentration above 5 m |              |     |                      |
+| OC          | [ ]   |                    | OBS : Ocean Colour                             |              |     |                      |
+| ARGO_CHL    | [ ]   |                    | OBS : Argo Chlorophyll                         |              |     |                      |
+| ARGO_NO3    | [ ]   |                    | OBS : Argo Nitrate                             |              |     |                      |
+| ARGO_O2     | [ ]   |                    | OBS : Argo O2                                  |              |     |                      |
+| ARGO_DIC    | [ ]   |                    | OBS : Argo CO2                                 |              |     |                      |
+| ARGO_POC    | [ ]   |                    | OBS : Argo POC                                 |              |     |                      |
+
+
+
+
 ## poc     
 * Requirements : ['POM','GOM'] ,
 * Units        : 'mmol C m-3', 
